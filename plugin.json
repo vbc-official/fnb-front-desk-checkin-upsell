@@ -1,0 +1,17 @@
+{
+  "name": "fnb-front-desk-checkin-upsell",
+  "displayName": "Quy trình Lễ tân Check-in/out nhanh và kịch bản Upsell nâng hạng phòng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-front-desk-checkin-upsell",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình Lễ tân Check-in/out nhanh và kịch bản Upsell nâng hạng phòng - Chuẩn hóa quy trình đón tiếp, làm thủ tục Check-in dưới 3 phút | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-front-desk-checkin-upsell cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-front-desk-checkin-upsell"
+  ]
+}
